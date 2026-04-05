@@ -1,0 +1,6 @@
+[
+  { "name": "Mercury", "period": 88, "radius": 50, "color": "gray" },
+  { "name": "Venus", "period": 225, "radius": 100, "color": "yellow" },
+  { "name": "Earth", "period": 365, "radius": 150, "color": "blue" },
+  { "name": "Mars", "period": 687, "radius": 200, "color": "red" }
+]
